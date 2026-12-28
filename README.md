@@ -9,12 +9,20 @@ Juego de terror en primera persona para Windows, hecho con **Unreal Engine 5**. 
 ## Instalar
 
 1. Descarga `BackroomsEscape.exe` (0,6 MB) y guárdalo en la carpeta donde quieras el juego.
-2. Ábrelo. Descarga 4,6 GB en una carpeta «Backrooms Escape» y arranca el juego.
-3. Desde entonces, abre el `BackroomsEscape.exe` de esa carpeta. Si hay una versión nueva, baja solo lo que cambia.
+2. Ábrelo. Descarga 6 GB en una carpeta «Backrooms Escape» y arranca el juego.
+3. Desde entonces, ábrelo con el acceso directo del escritorio. Si hay una versión nueva, baja solo lo que cambia.
 
 El programa no está firmado, así que Windows puede avisar al abrirlo. Si confías en la descarga, pulsa *Más información* → *Ejecutar de todas formas*.
 
-**Necesitas** Windows 10 u 11 de 64 bits, una gráfica compatible con DirectX 12 y 10 GB libres. Se ha probado en una GeForce RTX 5060 de 8 GB; en equipos menos potentes, todavía no.
+**Necesitas** Windows 10 u 11 de 64 bits, una gráfica compatible con DirectX 12 y 14 GB libres. Se ha probado en una GeForce RTX 5060 de 8 GB; en equipos menos potentes, todavía no.
+
+## Novedades de la 1.0.1
+
+- Nivel 0: salas cerradas con puertas que se abren con la mano. En una está la llave de la salida.
+- Online: algo puede contestarte con tu voz o la de un compañero, y al caer pasas a espectador. Si caéis todos, el nivel empieza de nuevo.
+- Quien crea la sala puede reiniciar el nivel y expulsar a un jugador desde Esc.
+- `J` silba y `K` pone o quita la cámara VHS.
+- La cordura tiene barra y se nota, los monstruos ya no patinan y el salto pesa más.
 
 ## Niveles
 
@@ -55,6 +63,7 @@ El mapa, los monstruos, la sirena y los apagones son los mismos para todos. El o
 | I · 1-5 | Inventario · barra rápida |
 | Q · G | Beber agua de almendras · barra luminosa |
 | Clic derecho | Zoom; la rueda cambia los aumentos |
+| J · K | Silbar · cámara VHS |
 | V · T | Hablar · chat (online) |
 | Esc | Pausa |
 

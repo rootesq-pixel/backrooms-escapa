@@ -73,6 +73,7 @@
       </button>
       <nav class="site-nav" id="menu-principal" aria-label="Navegación principal">
         <ul>
+          <li><a href="#novedades">Novedades</a></li>
           <li><a href="#juego">El juego</a></li>
           <li><a href="#capturas">Capturas</a></li>
           <li><a href="#niveles">Niveles</a></li>
@@ -105,7 +106,7 @@
           </a>
           <a class="btn btn-ghost" href="#capturas">Ver capturas</a>
         </div>
-        <p class="hero-note">Versión 1.0.0 · Windows 64 bits · gratis. Bajas un instalador de 0,6 MB, que descarga el juego (4,6 GB) y lo mantiene al día.</p>
+        <p class="hero-note">Versión 1.0.1 · Windows 64 bits · gratis. Bajas un instalador de 0,6 MB, que descarga el juego (6 GB) y lo mantiene al día.</p>
         <ul class="hero-facts" aria-label="Datos rápidos">
           <li><strong>11</strong> niveles</li>
           <li><strong>8</strong> mapas por nivel</li>
@@ -114,6 +115,29 @@
         </ul>
       </div>
       <a class="scroll-hint" href="#juego" aria-label="Bajar a la sección del juego"><span aria-hidden="true">▼</span></a>
+    </section>
+
+    <section class="section section-dark reveal" id="novedades" aria-labelledby="novedades-title">
+      <div class="container">
+        <header class="section-head">
+          <p class="section-tag">// NUEVO</p>
+          <h2 id="novedades-title">Novedades de la 1.0.1</h2>
+          <p class="section-lead">Si ya tienes el juego, ábrelo con su <code>BackroomsEscape.exe</code> y se actualiza solo.</p>
+        </header>
+        <ul class="ue-list">
+          <li><strong>Salas cerradas en el nivel 0.</strong> Tienen puertas que se abren y se cierran con la mano. En una de ellas está la llave de la salida.</li>
+          <li><strong>Algo repite tu voz.</strong> Si hablas online, puede contestarte con tu voz o con la de un compañero.</li>
+          <li><strong>Silba con <kbd>J</kbd>.</strong> Tus compañeros te oyen. Los monstruos también.</li>
+          <li><strong>Espectador al caer.</strong> Sigues la partida desde la cámara de los demás. Si caéis todos, el nivel empieza de nuevo.</li>
+          <li><strong>Más control para quien crea la sala.</strong> Desde <kbd>Esc</kbd> puede reiniciar el nivel y expulsar a un jugador. Todos ven la lista.</li>
+          <li><strong>La cordura se nota.</strong> Tiene su barra, y al bajar la imagen pierde color.</li>
+          <li><strong>Mejor movimiento.</strong> Los monstruos ya no patinan al andar y el salto pesa más.</li>
+          <li><strong>Arreglos.</strong> Se ve la linterna del compañero, tu reflejo tiene cabeza y la figura del apagón sale en el mismo sitio para todos.</li>
+          <li><strong>Más detalle.</strong> Paredes, moqueta y puertas del nivel 0 en 8K. Tejados, ruinas y maderas de otros niveles, en 4K.</li>
+          <li><strong>La cámara VHS pasa a la <kbd>K</kbd></strong>, porque la <kbd>V</kbd> es para hablar.</li>
+          <li><strong>Acceso directo</strong> en el escritorio al instalar.</li>
+        </ul>
+      </div>
     </section>
 
     <section class="section reveal" id="juego" aria-labelledby="juego-title">
@@ -149,6 +173,18 @@
               <img src="assets/img/portal-sala.jpg" alt="Captura del juego: taller con bobinas de cobre, una pizarra y un marco metálico por el que se ve el nivel 0." width="1280" height="720" loading="lazy" decoding="async">
             </button>
             <p class="gallery-caption">Comienzo · La sala del portal</p>
+          </li>
+          <li class="gallery-item">
+            <button type="button" class="gallery-btn" data-full="assets/img/sala-refugio.jpg" data-caption="Nivel 0 · Alguien ha vivido aquí. Captura del juego.">
+              <img src="assets/img/sala-refugio.jpg" alt="Captura del juego: cuarto iluminado por la linterna con un colchón, latas, botellas y marcas de conteo en la pared." width="1280" height="720" loading="lazy" decoding="async">
+            </button>
+            <p class="gallery-caption">Nivel 0 · Alguien ha vivido aquí</p>
+          </li>
+          <li class="gallery-item">
+            <button type="button" class="gallery-btn" data-full="assets/img/sala-oficina.jpg" data-caption="Nivel 0 · Una de las salas cerradas. Captura del juego.">
+              <img src="assets/img/sala-oficina.jpg" alt="Captura del juego: oficina amarilla con archivadores, escritorio, ordenador antiguo y un corcho con papeles." width="1280" height="720" loading="lazy" decoding="async">
+            </button>
+            <p class="gallery-caption">Nivel 0 · Una de las salas cerradas</p>
           </li>
           <li class="gallery-item">
             <button type="button" class="gallery-btn" data-full="assets/img/online.jpg" data-caption="Online · Un compañero al otro lado del portal. Captura del juego.">
@@ -447,7 +483,7 @@
               <li>La voz: mantén <kbd>V</kbd> y te oirá quien esté a menos de 12 metros.</li>
               <li>El chat, con <kbd>T</kbd>.</li>
               <li>El ascensor: si uno baja, los demás van detrás.</li>
-              <li>Si caes, vuelves al principio del nivel con tus cosas.</li>
+              <li>Si caes, miras a los demás. Si caéis todos, el nivel empieza de nuevo.</li>
             </ul>
           </div>
         </div>
@@ -475,7 +511,9 @@
           <div class="control"><dt><span class="keys"><kbd>I</kbd></span></dt><dd>Inventario</dd></div>
           <div class="control"><dt><span class="keys"><kbd>1</kbd><span class="key-sep">–</span><kbd>5</kbd></span></dt><dd>Barra rápida</dd></div>
           <div class="control"><dt><span class="keys"><kbd class="key-wide">Clic derecho</kbd></span></dt><dd>Zoom de la cámara; la rueda cambia los aumentos</dd></div>
-          <div class="control"><dt><span class="keys"><kbd>V</kbd></span></dt><dd>Hablar online · solo: cámara VHS sí o no</dd></div>
+          <div class="control"><dt><span class="keys"><kbd>V</kbd></span></dt><dd>Hablar online</dd></div>
+          <div class="control"><dt><span class="keys"><kbd>K</kbd></span></dt><dd>Cámara VHS sí o no</dd></div>
+          <div class="control"><dt><span class="keys"><kbd>J</kbd></span></dt><dd>Silbar</dd></div>
           <div class="control"><dt><span class="keys"><kbd>T</kbd></span></dt><dd>Chat online</dd></div>
           <div class="control"><dt><span class="keys"><kbd class="key-wide">Esc</kbd></span></dt><dd>Pausa</dd></div>
         </dl>
@@ -495,11 +533,11 @@
               <svg class="btn-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 5.5 10.5 4.4v7.1H3V5.5Zm0 13 7.5 1.1v-7H3v5.9Zm8.4 1.2L21 21v-8.4h-9.6v7.1Zm0-15.4v7.2H21V3l-9.6 1.3Z"/></svg>
               Descargar para Windows
             </a>
-            <p class="download-note"><strong>Versión 1.0.0</strong> · instalador de 0,6 MB.</p>
+            <p class="download-note"><strong>Versión 1.0.1</strong> · instalador de 0,6 MB.</p>
             <ol class="steps">
               <li>Guarda <code>BackroomsEscape.exe</code> en la carpeta donde quieras el juego.</li>
-              <li>Ábrelo. Descarga 4,6 GB en una carpeta «Backrooms Escape» y arranca el juego.</li>
-              <li>Desde entonces, abre el <code>BackroomsEscape.exe</code> de esa carpeta: si hay versión nueva, baja solo lo que cambia.</li>
+              <li>Ábrelo. Descarga 6 GB en una carpeta «Backrooms Escape» y arranca el juego.</li>
+              <li>Desde entonces, ábrelo con el acceso directo del escritorio: si hay versión nueva, baja solo lo que cambia.</li>
             </ol>
             <p class="download-note download-smartscreen"><strong>Aviso de Windows:</strong> el programa no está firmado, así que puede salir «Windows protegió su PC». Si confías en la descarga, pulsa <em>Más información</em> → <em>Ejecutar de todas formas</em>.</p>
             <p class="download-note"><a href="https://github.com/rootesq-pixel/backrooms-escapa" target="_blank" rel="noopener">Repositorio en GitHub<span class="sr-only"> (se abre en una pestaña nueva)</span></a></p>
@@ -511,7 +549,7 @@
               <tbody>
                 <tr><th scope="row">Sistema</th><td>Windows 10 u 11 de 64 bits</td></tr>
                 <tr><th scope="row">Gráfica</th><td>Compatible con DirectX 12</td></tr>
-                <tr><th scope="row">Disco</th><td>10 GB libres, mejor en SSD</td></tr>
+                <tr><th scope="row">Disco</th><td>14 GB libres, mejor en SSD</td></tr>
                 <tr><th scope="row">Internet</th><td>Para instalar, actualizar y jugar online</td></tr>
                 <tr><th scope="row">Probado en</th><td>GeForce RTX 5060 de 8 GB, Ryzen 7 5800X3D y 32 GB de memoria</td></tr>
               </tbody>
