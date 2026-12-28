@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="es" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- El título visible se cambia con la constante GAME_TITLE de script.js.
+       Las etiquetas <title>/meta de abajo son la copia estática para buscadores y redes sociales:
+       si cambias el título, actualízalas también. -->
+  <title>BACKROOMS: ESCAPA — Juego de terror en primera persona para Windows PC</title>
+  <meta name="description" content="BACKROOMS: ESCAPA es un juego de terror en primera persona para Windows hecho con Unreal Engine 5. 11 niveles de las Backrooms, mapas al azar y online de hasta 8 jugadores con código.">
+  <meta name="keywords" content="Backrooms, juego de terror, primera persona, Unreal Engine 5, online, cooperativo, Windows, PC, Poolrooms, found footage, VHS">
+  <meta name="author" content="Equipo de BACKROOMS: ESCAPA">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#14110a">
+  <meta name="color-scheme" content="dark">
+  <link rel="canonical" href="https://rootesq-pixel.github.io/backrooms-escapa/">
+  <meta property="og:url" content="https://rootesq-pixel.github.io/backrooms-escapa/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:site_name" content="BACKROOMS: ESCAPA">
+  <meta property="og:title" content="BACKROOMS: ESCAPA — Escapa de las Backrooms">
+  <meta property="og:description" content="Terror en primera persona para Windows. 11 niveles, mapas al azar y online de hasta 8 jugadores.">
+  <meta property="og:image" content="https://rootesq-pixel.github.io/backrooms-escapa/assets/img/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Sala con bobinas de cobre y un portal por el que se ve un pasillo amarillo.">
+  <!-- Twitter / X -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="BACKROOMS: ESCAPA — Escapa de las Backrooms">
+  <meta name="twitter:description" content="Terror en primera persona para Windows. 11 niveles, mapas al azar y online de hasta 8 jugadores.">
+  <meta name="twitter:image" content="https://rootesq-pixel.github.io/backrooms-escapa/assets/img/og-image.jpg">
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%2314110a'/%3E%3Crect x='6' y='6' width='52' height='52' fill='none' stroke='%23f2d65c' stroke-width='4'/%3E%3Ccircle cx='32' cy='32' r='9' fill='%23e5322d'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="fx.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "VideoGame",
+    "name": "BACKROOMS: ESCAPA",
+    "description": "Juego indie de terror en primera persona: escapa de las Backrooms a través de 11 niveles.",
+    "genre": ["Terror", "Survival horror"],
+    "gamePlatform": "PC (Windows)",
+    "numberOfPlayers": {"@type": "QuantitativeValue", "minValue": 1, "maxValue": 8},
+    "operatingSystem": "Windows",
+    "applicationCategory": "Game",
+    "inLanguage": "es",
+    "playMode": ["SinglePlayer", "CoOp", "MultiPlayer"]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <!-- Capas de efecto VHS (decorativas) -->
+  <div class="vhs-overlay" aria-hidden="true">
+    <canvas id="vhs-noise" class="vhs-noise" width="160" height="90" data-fit></canvas>
+    <div class="vhs-scanlines"></div>
+    <div class="vhs-vignette"></div>
+    <div class="vhs-tracking"></div>
+  </div>
+
+  <header class="site-header" id="inicio-cabecera">
+    <div class="fluo-bar" aria-hidden="true"></div>
+    <div class="header-inner">
+      <a class="logo" href="#inicio" data-title>BACKROOMS: ESCAPA</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu-principal">
+        <span class="nav-toggle-bars" aria-hidden="true"></span>
+        <span class="sr-only">Abrir menú</span>
+      </button>
+      <nav class="site-nav" id="menu-principal" aria-label="Navegación principal">
+        <ul>
+          <li><a href="#juego">El juego</a></li>
+          <li><a href="#capturas">Capturas</a></li>
+          <li><a href="#niveles">Niveles</a></li>
+          <li><a href="#monstruos">Monstruos</a></li>
+          <li><a href="#online">Online</a></li>
+          <li><a href="#controles">Controles</a></li>
+          <li><a href="#creditos">Créditos</a></li>
+          <li><a class="nav-cta" href="#descarga">Descarga</a></li>
+        </ul>
+      </nav>
+      <div class="rec" aria-hidden="true">
+        <span class="rec-dot"></span><span class="rec-label">REC</span>
+        <span class="rec-time" id="rec-time">00:00:00:00</span>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="hero" id="inicio" aria-labelledby="hero-title">
+      <div class="hero-wallpaper" aria-hidden="true"></div>
+      <div class="hero-light" aria-hidden="true"></div>
+      <div class="hero-inner">
+        <p class="hero-kicker"><span class="tape">CINTA 01</span> Terror indie en primera persona · Windows PC</p>
+        <h1 class="glitch" id="hero-title" data-title data-text="BACKROOMS: ESCAPA">BACKROOMS: ESCAPA</h1>
+        <p class="hero-tagline">Has atravesado la pared equivocada. Zumbido de fluorescentes, moqueta húmeda y kilómetros de pasillos amarillos. Algo te sigue. <strong>Encuentra la salida.</strong></p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="https://github.com/rootesq-pixel/backrooms-escapa/releases/download/juego/BackroomsEscape.exe">
+            <svg class="btn-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 5.5 10.5 4.4v7.1H3V5.5Zm0 13 7.5 1.1v-7H3v5.9Zm8.4 1.2L21 21v-8.4h-9.6v7.1Zm0-15.4v7.2H21V3l-9.6 1.3Z"/></svg>
+            Descargar para Windows
+          </a>
+          <a class="btn btn-ghost" href="#capturas">Ver capturas</a>
+        </div>
+        <p class="hero-note">Versión 1.0.0 · Windows 64 bits · gratis. Bajas un instalador de 0,6 MB, que descarga el juego (4,6 GB) y lo mantiene al día.</p>
+        <ul class="hero-facts" aria-label="Datos rápidos">
+          <li><strong>11</strong> niveles</li>
+          <li><strong>8</strong> mapas por nivel</li>
+          <li><strong>1-8</strong> jugadores</li>
+          <li>Hecho con <strong>Unreal Engine 5</strong></li>
+        </ul>
+      </div>
+      <a class="scroll-hint" href="#juego" aria-label="Bajar a la sección del juego"><span aria-hidden="true">▼</span></a>
+    </section>
+
+    <section class="section reveal" id="juego" aria-labelledby="juego-title">
+      <div class="container">
+        <header class="section-head">
+          <p class="section-tag">// 01</p>
+          <h2 id="juego-title">El juego</h2>
+          <p class="section-lead">Entras por un portal, buscas la llave y bajas en ascensor al siguiente nivel. Si es que lo encuentras.</p>
+        </header>
+        <ul class="ue-list">
+          <li><strong>Empiezas ante un portal.</strong> Por él se ve el nivel 0. Entra y sal las veces que quieras.</li>
+          <li><strong>La salida es un ascensor.</strong> No hay cartel ni flecha. Encuentra la llave buena y, si estás cerca, sigue su campana.</li>
+          <li><strong>Cada partida cambia.</strong> Cada nivel tiene 8 mapas y te toca uno al azar.</li>
+          <li><strong>Parece una cinta encontrada.</strong> Cámara VHS con ojo de pez y zoom. Si la prefieres limpia, se quita en la configuración.</li>
+          <li><strong>Tienes cuerpo.</strong> Al mirar abajo ves el traje, las manos y los pies. La linterna va en tu mano y las pilas se cambian de verdad.</li>
+          <li><strong>Luz en tiempo real.</strong> Sale de los paneles, de la linterna y de las alarmas, y rebota en paredes y agua.</li>
+          <li><strong>Agua que responde.</strong> Salpica, hace ondas y suena al caminar. Se puede nadar, bucear y salir por la escalera.</li>
+          <li><strong>Sustos de cerca.</strong> Si te atrapan, lo verás en primer plano. Hay una opción para suavizarlos.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section reveal" id="capturas" aria-labelledby="capturas-title">
+      <div class="container">
+        <header class="section-head">
+          <p class="section-tag">// 02</p>
+          <h2 id="capturas-title">Capturas</h2>
+          <p class="section-lead">Todas son del juego, tal como se ve.</p>
+        </header>
+        <ul class="gallery">
+          <li class="gallery-item">
+            <button type="button" class="gallery-btn" data-full="assets/img/portal-sala.jpg" data-caption="Comienzo · La sala del portal. Captura del juego.">
+              <img src="assets/img/portal-sala.jpg" alt="Captura del juego: taller con bobinas de cobre, una pizarra y un marco metálico por el que se ve el nivel 0." width="1280" height="720" loading="lazy" decoding="async">
+            </button>
+            <p class="gallery-caption">Comienzo · La sala del portal</p>
+          </li>
+          <li class="gallery-item">
+            <button type="button" class="gallery-btn" data-full="assets/img/online.jpg" data-caption="Online · Un compañero al otro lado del portal. Captura del juego.">
+              <img src="assets/img/online.jpg" alt="Captura del juego: jugador con traje amarillo visto a través del portal entre rayos." width="1280" height="720" loading="lazy" decoding="async">
+            </button>
+            <p class="gallery-caption">Online · Un compañero al otro lado del portal</p>
+          </li>
+          <li class="gallery-item">
+            <button type="button" class="gallery-btn" data-full="assets/img/traje.jpg" data-caption="Jugador · El traje. Captura del juego.">
+              <img src="assets/img/traje.jpg" alt="Captura del juego: jugador con traje amarillo y visor negro que refleja el techo." width="1280" height="720" loading="lazy" decoding="async">
+            </button>
+            <p class="gallery-caption">Jugador · El traje</p>
+          </li>
+          <li class="gallery-item">
+            <button type="button" class="gallery-btn" data-full="assets/img/cuerpo.jpg" data-caption="Jugador · Tu cuerpo, al mirar abajo. Captura del juego.">
+              <img src="assets/img/cuerpo.jpg" alt="Captura del juego: vista hacia abajo con el traje, los guantes y las botas sobre la moqueta." width="1280" height="720" loading="lazy" decoding="async">
+            </button>
+            <p class="gallery-caption">Jugador · Tu cuerpo, al mirar abajo</p>
+          </li>
+          <li class="gallery-item">
+            <button type="button" class="gallery-btn" data-full="assets/img/linterna.jpg" data-caption="Jugador · La linterna en la mano. Captura del juego.">
+              <img src="assets/img/linterna.jpg" alt="Captura del juego: mano con guante negro sujetando la linterna ante el portal." width="1280" height="720" loading="lazy" decoding="async">
+            </button>
+            <p class="gallery-caption">Jugador · La linterna en la mano</p>
+          </li>
+          <li class="gallery-item">
+            <button type="button" class="gallery-btn" data-full="assets/img/piscina.jpg" data-caption="Nivel 2 · Nadando hacia la escalera. Captura del juego.">
+              <img src="assets/img/piscina.jpg" alt="Captura del juego: superficie de la piscina con la escalera metálica al fondo." width="1280" height="720" loading="lazy" decoding="async">
+            </button>
+            <p class="gallery-caption">Nivel 2 · Nadando hacia la escalera</p>
+          </li>
+          <li class="gallery-item">
+            <button type="button" class="gallery-btn" data-full="assets/img/barca.jpg" data-caption="Nivel 7 · En barca, con la cámara VHS. Captura del juego.">
+              <img src="assets/img/barca.jpg" alt="Captura del juego: proa de una barca con un farol frente a casas sobre pilotes." width="1280" height="720" loading="lazy" decoding="async">
+            </button>
+            <p class="gallery-caption">Nivel 7 · En barca, con la cámara VHS</p>
+          </li>
+          <li class="gallery-item">
+            <button type="button" class="gallery-btn" data-full="assets/img/hotel.jpg" data-caption="Nivel 3 · Hotel abandonado. Captura del juego.">
+              <img src="assets/img/hotel.jpg" alt="Captura del juego: pasillo largo de hotel con papel de damasco rojo, moqueta de rombos y apliques encendidos." width="1280" height="720" loading="lazy" decoding="async">
+            </button>
+            <p class="gallery-caption">Nivel 3 · Hotel abandonado</p>
+          </li>
+          <li class="gallery-item">
+            <button type="button" class="gallery-btn" data-full="assets/img/desierto.jpg" data-caption="Nivel 114 · El todoterreno. Captura del juego.">
+              <img src="assets/img/desierto.jpg" alt="Captura del juego: todoterreno visto por detrás sobre la arena, junto a un coche oxidado." width="1280" height="720" loading="lazy" decoding="async">
+            </button>
+            <p class="gallery-caption">Nivel 114 · El todoterreno</p>
+          </li>
+          <li class="gallery-item">
+            <button type="button" class="gallery-btn" data-full="assets/img/inventario.jpg" data-caption="Menú · Inventario. Captura del juego.">
+              <img src="assets/img/inventario.jpg" alt="Captura del juego: maletín con objetos y la ficha de una pila." width="1280" height="720" loading="lazy" decoding="async">
+            </button>
+            <p class="gallery-caption">Menú · Inventario</p>
+          </li>
+          <li class="gallery-item">
+            <button type="button" class="gallery-btn" data-full="assets/img/configuracion.jpg" data-caption="Menú · Configuración. Captura del juego.">
+              <img src="assets/img/configuracion.jpg" alt="Captura del juego: ajustes de imagen con calidad, brillo y cámara VHS." width="1280" height="720" loading="lazy" decoding="async">
+            </button>
+            <p class="gallery-caption">Menú · Configuración</p>
+          </li>
+          <li class="gallery-item">
+            <button type="button" class="gallery-btn" data-full="assets/img/niveles.jpg" data-caption="Menú · Selector de niveles. Captura del juego.">
+              <img src="assets/img/niveles.jpg" alt="Captura del juego: selector con once niveles y una vista grande del elegido." width="1280" height="720" loading="lazy" decoding="async">
+            </button>
+            <p class="gallery-caption">Menú · Selector de niveles</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section reveal" id="niveles" aria-labelledby="niveles-title">
+      <div class="container">
+        <header class="section-head">
+          <p class="section-tag">// 03</p>
+          <h2 id="niveles-title">Niveles</h2>
+          <p class="section-lead">Puedes jugarlos seguidos o elegir uno en el menú.</p>
+        </header>
+        <ol class="level-grid">
+          <li class="level-card">
+            <img src="assets/img/nivel-0.jpg" alt="Nivel 0: sala amarilla con pilares y paneles de luz en el techo, que se pierde en la oscuridad." width="960" height="540" loading="lazy" decoding="async">
+            <div class="level-body">
+              <p class="level-num">NIVEL 0</p>
+              <h3>Oficinas amarillas</h3>
+              <p>Moqueta húmeda, papel pintado amarillento y el zumbido de los fluorescentes. A veces salta la sirena y todo se vuelve rojo. Otras veces se va la luz, y al volver hay alguien a unos metros.</p>
+            </div>
+          </li>
+          <li class="level-card">
+            <img src="assets/img/nivel-1.jpg" alt="Nivel 1: aparcamiento de hormigón manchado con líneas amarillas y muy poca luz." width="960" height="540" loading="lazy" decoding="async">
+            <div class="level-body">
+              <p class="level-num">NIVEL 1</p>
+              <h3>Aparcamiento</h3>
+              <p>Hormigón, pilares y manchas de aceite. Las luces están muy lejos unas de otras.</p>
+            </div>
+          </li>
+          <li class="level-card">
+            <img src="assets/img/nivel-2.jpg" alt="Nivel 2: sala de azulejos claros con una franja azul y agua azul que refleja las lámparas." width="960" height="540" loading="lazy" decoding="async">
+            <div class="level-body">
+              <p class="level-num">NIVEL 2</p>
+              <h3>Poolrooms</h3>
+              <p>Azulejos, agua estancada y una luz azulada que no debería existir. Si caes en lo hondo, sal por la escalera de la piscina.</p>
+            </div>
+          </li>
+          <li class="level-card">
+            <img src="assets/img/nivel-3.jpg" alt="Nivel 3: pasillo largo de hotel con papel de damasco rojo, moqueta de rombos y apliques encendidos." width="960" height="540" loading="lazy" decoding="async">
+            <div class="level-body">
+              <p class="level-num">NIVEL 3</p>
+              <h3>Hotel abandonado</h3>
+              <p>Moqueta roja y lámparas casi muertas. Sin linterna no verás nada.</p>
+            </div>
+          </li>
+          <li class="level-card">
+            <img src="assets/img/nivel-4.jpg" alt="Nivel 4: pasillo de chapa oxidada con una franja amarilla y una luz roja de emergencia." width="960" height="540" loading="lazy" decoding="async">
+            <div class="level-body">
+              <p class="level-num">NIVEL 4</p>
+              <h3>Complejo industrial</h3>
+              <p>Tuberías, chapa oxidada y luces de emergencia. Algo corre más rápido que tú.</p>
+            </div>
+          </li>
+          <li class="level-card">
+            <img src="assets/img/nivel-5.jpg" alt="Nivel 5: campo de hierba bajo la niebla con postes de luz a lo lejos." width="960" height="540" loading="lazy" decoding="async">
+            <div class="level-body">
+              <p class="level-num">NIVEL 5</p>
+              <h3>Campo infinito</h3>
+              <p>Hierba hasta las rodillas, un cielo que no cambia y casas donde no vive nadie. El campo no se acaba.</p>
+            </div>
+          </li>
+          <li class="level-card">
+            <img src="assets/img/nivel-6.jpg" alt="Nivel 6: parque infantil vacío con suelo de colores y globos pintados en las paredes." width="960" height="540" loading="lazy" decoding="async">
+            <div class="level-body">
+              <p class="level-num">NIVEL 6</p>
+              <h3>Parque de bolas</h3>
+              <p>Colchonetas descoloridas, piscinas de bolas y una música de cajita que suena muy lejos.</p>
+            </div>
+          </li>
+          <li class="level-card">
+            <img src="assets/img/nivel-7.jpg" alt="Nivel 7: casas sobre pilotes en un mar gris con un faro entre la niebla." width="960" height="540" loading="lazy" decoding="async">
+            <div class="level-body">
+              <p class="level-num">NIVEL 7</p>
+              <h3>Talasofobia</h3>
+              <p>Agua gris hasta donde alcanza la niebla. Cruza en barca, baja al fondo en una jaula y encuentra la gruta.</p>
+            </div>
+          </li>
+          <li class="level-card">
+            <img src="assets/img/nivel-114.jpg" alt="Nivel 114: todoterreno aparcado sobre dunas de arena ondulada." width="960" height="540" loading="lazy" decoding="async">
+            <div class="level-body">
+              <p class="level-num">NIVEL 114</p>
+              <h3>El Desierto Cálido</h3>
+              <p>Arena hasta el horizonte, aldeas en ruinas, tormentas y arenas movedizas. Aquí no te persigue nadie, y hay un todoterreno para conducir.</p>
+            </div>
+          </li>
+          <li class="level-card">
+            <img src="assets/img/nivel-7460.jpg" alt="Nivel 7460: pasillo gris azulado con puertas blancas iguales a los dos lados hasta el infinito." width="960" height="540" loading="lazy" decoding="async">
+            <div class="level-body">
+              <p class="level-num">NIVEL 7460</p>
+              <h3>El pasillo de las puertas</h3>
+              <p>Pasillos que no terminan y miles de puertas blancas iguales. A tu espalda, alguien camina cuando tú caminas.</p>
+            </div>
+          </li>
+          <li class="level-card">
+            <img src="assets/img/nivel-188.jpg" alt="Nivel 188: patio cerrado por cinco plantas de ventanas, algunas encendidas, bajo un cielo nublado." width="960" height="540" loading="lazy" decoding="async">
+            <div class="level-body">
+              <p class="level-num">NIVEL 188</p>
+              <h3>El Patio de las Ventanas</h3>
+              <p>Un patio cerrado y cinco plantas de ventanitas con cortinas. Si alguien te hace señas desde una, no entres en esa habitación.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section section-dark reveal" id="monstruos" aria-labelledby="monstruos-title">
+      <div class="container">
+        <header class="section-head">
+          <p class="section-tag">// 04</p>
+          <h2 id="monstruos-title">Monstruos</h2>
+          <p class="section-lead">Patrullan, te oyen correr y ven tu linterna.</p>
+        </header>
+        <ul class="monster-grid">
+          <li class="monster-card">
+            <figure>
+              <div class="monster-img"><img src="assets/img/criatura-0.jpg" alt="El Alto: criatura pálida sin ojos con una boca enorme llena de dientes." width="800" height="600" loading="lazy" decoding="async"></div>
+              <figcaption>
+                <span class="monster-level">Nivel 0 · Oficinas amarillas</span>
+                <strong class="monster-name">El Alto</strong>
+                <span class="monster-desc">Pálido y estirado más allá de lo humano. Recorre las oficinas hasta que te ve.</span>
+              </figcaption>
+            </figure>
+          </li>
+          <li class="monster-card">
+            <figure>
+              <div class="monster-img"><img src="assets/img/criatura-1.jpg" alt="La figura: muñeco de cara blanca sin boca ni nariz y túnica negra, iluminado por la linterna." width="800" height="600" loading="lazy" decoding="async"></div>
+              <figcaption>
+                <span class="monster-level">Nivel 0 · Solo en los apagones</span>
+                <strong class="monster-name">La figura</strong>
+                <span class="monster-desc">No camina. Se va la luz, suena un golpe y está ahí. Date la vuelta y ya no.</span>
+              </figcaption>
+            </figure>
+          </li>
+          <li class="monster-card">
+            <figure>
+              <div class="monster-img"><img src="assets/img/criatura-2.jpg" alt="El Coloso: cabeza enorme de piel rugosa con dos ojos blancos." width="800" height="600" loading="lazy" decoding="async"></div>
+              <figcaption>
+                <span class="monster-level">Nivel 1 · Aparcamiento</span>
+                <strong class="monster-name">El Coloso</strong>
+                <span class="monster-desc">Una mole que te ve desde muy lejos. Hay dos.</span>
+              </figcaption>
+            </figure>
+          </li>
+          <li class="monster-card">
+            <figure>
+              <div class="monster-img"><img src="assets/img/criatura-3.jpg" alt="El Ahogado: figura azulada con el pelo negro y mojado tapándole la cara." width="800" height="600" loading="lazy" decoding="async"></div>
+              <figcaption>
+                <span class="monster-level">Nivel 2 · Poolrooms</span>
+                <strong class="monster-name">El Ahogado</strong>
+                <span class="monster-desc">Empapado, con el pelo pegado a la cara. Te busca por el agua.</span>
+              </figcaption>
+            </figure>
+          </li>
+          <li class="monster-card">
+            <figure>
+              <div class="monster-img"><img src="assets/img/criatura-4.jpg" alt="El Huésped: rostro gris agrietado con los ojos en blanco." width="800" height="600" loading="lazy" decoding="async"></div>
+              <figcaption>
+                <span class="monster-level">Nivel 3 · Hotel abandonado</span>
+                <strong class="monster-name">El Huésped</strong>
+                <span class="monster-desc">Nunca dejó la habitación. Son dos y oyen tus pasos.</span>
+              </figcaption>
+            </figure>
+          </li>
+          <li class="monster-card">
+            <figure>
+              <div class="monster-img"><img src="assets/img/criatura-5.jpg" alt="El Hollín: criatura gris con la cabeza deformada en tentáculos y un ojo blanco." width="800" height="600" loading="lazy" decoding="async"></div>
+              <figcaption>
+                <span class="monster-level">Nivel 4 · Complejo industrial</span>
+                <strong class="monster-name">El Hollín</strong>
+                <span class="monster-desc">Corre más que tú, y hay dos.</span>
+              </figcaption>
+            </figure>
+          </li>
+          <li class="monster-card">
+            <figure>
+              <div class="monster-img"><img src="assets/img/criatura-6.jpg" alt="El Vigía: figura cubierta de paja con ramas a modo de cuernos." width="800" height="600" loading="lazy" decoding="async"></div>
+              <figcaption>
+                <span class="monster-level">Nivel 5 · Campo infinito</span>
+                <strong class="monster-name">El Vigía</strong>
+                <span class="monster-desc">Está quieto entre la hierba, mirándote. En las casas estás a salvo.</span>
+              </figcaption>
+            </figure>
+          </li>
+          <li class="monster-card">
+            <figure>
+              <div class="monster-img"><img src="assets/img/criatura-7.jpg" alt="El Sumergido: criatura rosada y brillante con la cabeza deformada, saliendo de una piscina de bolas." width="800" height="600" loading="lazy" decoding="async"></div>
+              <figcaption>
+                <span class="monster-level">Nivel 6 · Parque de bolas</span>
+                <strong class="monster-name">El Sumergido</strong>
+                <span class="monster-desc">Vive bajo las bolas. Primero verás moverse la superficie.</span>
+              </figcaption>
+            </figure>
+          </li>
+          <li class="monster-card">
+            <figure>
+              <div class="monster-img"><img src="assets/img/criatura-8.jpg" alt="Los Pálidos y El Farolero: criatura pálida que sale del agua." width="800" height="600" loading="lazy" decoding="async"></div>
+              <figcaption>
+                <span class="monster-level">Nivel 7 · Talasofobia</span>
+                <strong class="monster-name">Los Pálidos y El Farolero</strong>
+                <span class="monster-desc">Unos rondan entre las casas. El otro espera en el fondo, con una luz.</span>
+              </figcaption>
+            </figure>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section reveal" id="online" aria-labelledby="online-title">
+      <div class="container">
+        <header class="section-head">
+          <p class="section-tag">// 05</p>
+          <h2 id="online-title">Juega con amigos</h2>
+          <p class="section-lead">Hasta 8 jugadores, sin cuentas y sin abrir puertos. Basta con un código.</p>
+        </header>
+        <div class="mp-grid">
+          <div class="mp-steps">
+            <h3>Cómo se juega</h3>
+            <ol class="steps">
+              <li>Uno pulsa <em>Jugar online</em>, crea una sala y pasa el código de 8 letras y números.</li>
+              <li>Los demás entran en <em>Jugar online</em> y escriben ese código.</li>
+              <li>Cuando estéis todos, quien creó la sala elige el nivel y empieza.</li>
+            </ol>
+            <p class="mp-tip">El online es nuevo y todavía se ha probado poco entre casas distintas. Si algo falla, <a href="https://github.com/rootesq-pixel/backrooms-escapa/issues" target="_blank" rel="noopener">cuéntalo aquí<span class="sr-only"> (se abre en una pestaña nueva)</span></a>.</p>
+          </div>
+          <div class="mp-side">
+            <h3>Qué compartís</h3>
+            <ul class="mp-list">
+              <li>El mismo mapa, la misma llave y los mismos monstruos.</li>
+              <li>La sirena, los apagones y los ruidos, a la vez para todos.</li>
+              <li>La voz: mantén <kbd>V</kbd> y te oirá quien esté a menos de 12 metros.</li>
+              <li>El chat, con <kbd>T</kbd>.</li>
+              <li>El ascensor: si uno baja, los demás van detrás.</li>
+              <li>Si caes, vuelves al principio del nivel con tus cosas.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-dark reveal" id="controles" aria-labelledby="controles-title">
+      <div class="container">
+        <header class="section-head">
+          <p class="section-tag">// 06</p>
+          <h2 id="controles-title">Controles</h2>
+          <p class="section-lead">Teclado y ratón. También funciona con mando.</p>
+        </header>
+        <dl class="controls">
+          <div class="control"><dt><span class="keys wasd"><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd></span></dt><dd>Moverse</dd></div>
+          <div class="control"><dt><span class="keys"><kbd class="key-wide">Ratón</kbd></span></dt><dd>Mirar</dd></div>
+          <div class="control"><dt><span class="keys"><kbd class="key-wide">Shift</kbd></span></dt><dd>Correr</dd></div>
+          <div class="control"><dt><span class="keys"><kbd class="key-wide">Espacio</kbd></span></dt><dd>Saltar · nadar hacia arriba</dd></div>
+          <div class="control"><dt><span class="keys"><kbd class="key-wide">Ctrl</kbd></span></dt><dd>Agacharse · nadar hacia abajo</dd></div>
+          <div class="control"><dt><span class="keys"><kbd>E</kbd></span></dt><dd>Usar, coger y abrir</dd></div>
+          <div class="control"><dt><span class="keys"><kbd>F</kbd></span></dt><dd>Linterna</dd></div>
+          <div class="control"><dt><span class="keys"><kbd>B</kbd></span></dt><dd>Cambiar la pila</dd></div>
+          <div class="control"><dt><span class="keys"><kbd>Q</kbd></span></dt><dd>Beber agua de almendras</dd></div>
+          <div class="control"><dt><span class="keys"><kbd>G</kbd></span></dt><dd>Barra luminosa</dd></div>
+          <div class="control"><dt><span class="keys"><kbd>I</kbd></span></dt><dd>Inventario</dd></div>
+          <div class="control"><dt><span class="keys"><kbd>1</kbd><span class="key-sep">–</span><kbd>5</kbd></span></dt><dd>Barra rápida</dd></div>
+          <div class="control"><dt><span class="keys"><kbd class="key-wide">Clic derecho</kbd></span></dt><dd>Zoom de la cámara; la rueda cambia los aumentos</dd></div>
+          <div class="control"><dt><span class="keys"><kbd>V</kbd></span></dt><dd>Hablar online · solo: cámara VHS sí o no</dd></div>
+          <div class="control"><dt><span class="keys"><kbd>T</kbd></span></dt><dd>Chat online</dd></div>
+          <div class="control"><dt><span class="keys"><kbd class="key-wide">Esc</kbd></span></dt><dd>Pausa</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="section reveal" id="descarga" aria-labelledby="descarga-title">
+      <div class="container">
+        <header class="section-head">
+          <p class="section-tag">// 07</p>
+          <h2 id="descarga-title">Descarga</h2>
+        </header>
+        <div class="download-box">
+          <div class="download-main">
+            <p class="download-platform">Windows PC · 64 bits</p>
+            <a class="btn btn-primary" href="https://github.com/rootesq-pixel/backrooms-escapa/releases/download/juego/BackroomsEscape.exe">
+              <svg class="btn-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 5.5 10.5 4.4v7.1H3V5.5Zm0 13 7.5 1.1v-7H3v5.9Zm8.4 1.2L21 21v-8.4h-9.6v7.1Zm0-15.4v7.2H21V3l-9.6 1.3Z"/></svg>
+              Descargar para Windows
+            </a>
+            <p class="download-note"><strong>Versión 1.0.0</strong> · instalador de 0,6 MB.</p>
+            <ol class="steps">
+              <li>Guarda <code>BackroomsEscape.exe</code> en la carpeta donde quieras el juego.</li>
+              <li>Ábrelo. Descarga 4,6 GB en una carpeta «Backrooms Escape» y arranca el juego.</li>
+              <li>Desde entonces, abre el <code>BackroomsEscape.exe</code> de esa carpeta: si hay versión nueva, baja solo lo que cambia.</li>
+            </ol>
+            <p class="download-note download-smartscreen"><strong>Aviso de Windows:</strong> el programa no está firmado, así que puede salir «Windows protegió su PC». Si confías en la descarga, pulsa <em>Más información</em> → <em>Ejecutar de todas formas</em>.</p>
+            <p class="download-note"><a href="https://github.com/rootesq-pixel/backrooms-escapa" target="_blank" rel="noopener">Repositorio en GitHub<span class="sr-only"> (se abre en una pestaña nueva)</span></a></p>
+          </div>
+          <div class="requirements">
+            <h3 id="requisitos">Qué necesitas</h3>
+            <table>
+              <caption class="sr-only">Requisitos del sistema</caption>
+              <tbody>
+                <tr><th scope="row">Sistema</th><td>Windows 10 u 11 de 64 bits</td></tr>
+                <tr><th scope="row">Gráfica</th><td>Compatible con DirectX 12</td></tr>
+                <tr><th scope="row">Disco</th><td>10 GB libres, mejor en SSD</td></tr>
+                <tr><th scope="row">Internet</th><td>Para instalar, actualizar y jugar online</td></tr>
+                <tr><th scope="row">Probado en</th><td>GeForce RTX 5060 de 8 GB, Ryzen 7 5800X3D y 32 GB de memoria</td></tr>
+              </tbody>
+            </table>
+            <p class="req-warning">Aún no se ha probado en equipos menos potentes. Si te va lento, baja la calidad gráfica y la escala de imagen en la configuración.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-dark reveal" id="creditos" aria-labelledby="creditos-title">
+      <div class="container">
+        <header class="section-head">
+          <p class="section-tag">// 08</p>
+          <h2 id="creditos-title">Créditos</h2>
+          <p class="section-lead">La lista completa, con cada archivo y su licencia, viene con el juego en <code>CREDITS.md</code>.</p>
+        </header>
+        <ul class="ue-list">
+          <li><strong>Monstruos</strong>, a partir de modelos CC0 de <a href="https://opengameart.org/content/3d-horror-game-monster" target="_blank" rel="noopener">HorrorGameMaker.com<span class="sr-only"> (se abre en una pestaña nueva)</span></a>, <a href="https://opengameart.org/content/giant-mutant" target="_blank" rel="noopener">Eldritch Grim<span class="sr-only"> (se abre en una pestaña nueva)</span></a>, <a href="https://opengameart.org/content/male-city-zombie-ready-for-use-in-game-engines" target="_blank" rel="noopener">Rikindle3D<span class="sr-only"> (se abre en una pestaña nueva)</span></a> y <a href="https://opengameart.org/content/horror-monster-0" target="_blank" rel="noopener">EmoPreben<span class="sr-only"> (se abre en una pestaña nueva)</span></a>.</li>
+          <li><strong>Animaciones del jugador</strong> de <a href="https://poly.pizza/m/z3TSQYx1Kn" target="_blank" rel="noopener">Quaternius<span class="sr-only"> (se abre en una pestaña nueva)</span></a> (CC0).</li>
+          <li><strong>Texturas y modelos</strong> CC0 de <a href="https://ambientcg.com" target="_blank" rel="noopener">ambientCG<span class="sr-only"> (se abre en una pestaña nueva)</span></a> y <a href="https://polyhaven.com" target="_blank" rel="noopener">Poly Haven<span class="sr-only"> (se abre en una pestaña nueva)</span></a>; el resto, propios, hechos en Blender.</li>
+          <li><strong>Pasos:</strong> <a href="https://kenney.nl/assets/impact-sounds" target="_blank" rel="noopener">Kenney<span class="sr-only"> (se abre en una pestaña nueva)</span></a> (CC0), <a href="https://opengameart.org/content/footsteps-on-different-surfaces" target="_blank" rel="noopener">congusbongus<span class="sr-only"> (se abre en una pestaña nueva)</span></a> (CC BY 3.0), y <a href="https://freesound.org/people/EminYILDIRIM/sounds/608663/" target="_blank" rel="noopener">EminYILDIRIM<span class="sr-only"> (se abre en una pestaña nueva)</span></a> y swuing (CC BY 4.0), recortados y mezclados.</li>
+          <li><strong>Nivel 114</strong>, adaptación libre de <a href="https://backrooms.fandom.com/es/wiki/Nivel_114" target="_blank" rel="noopener">«El Desierto Cálido»<span class="sr-only"> (se abre en una pestaña nueva)</span></a>, de Sonicelmaspro2 y Omaigad12 (CC BY-SA 3.0).</li>
+          <li>Hecho con <strong>Unreal Engine 5</strong> y <strong>Blender</strong>.</li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-title" data-title>BACKROOMS: ESCAPA</p>
+      <p class="footer-unity">Hecho con Unreal Engine 5</p>
+      <p class="footer-small">Juego indie para Windows PC. Las Backrooms son una leyenda colaborativa de Internet; este proyecto es una obra independiente.</p>
+      <p class="footer-small"><a href="#inicio">Volver arriba ↑</a></p>
+    </div>
+  </footer>
+
+  <dialog class="lightbox" id="lightbox" aria-label="Captura ampliada">
+    <form method="dialog"><button class="lightbox-close" type="submit" aria-label="Cerrar">✕</button></form>
+    <img alt="" id="lightbox-img">
+    <p id="lightbox-caption"></p>
+  </dialog>
+
+  <script src="script.js"></script>
+  <script src="fx.js"></script>
+</body>
+</html>
