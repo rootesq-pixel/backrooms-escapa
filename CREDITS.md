@@ -248,3 +248,7 @@ Grabaciones reales de «Door Open, Door Close Set», de qubodup — https://open
 ## Desgaste de los niveles (1.0.7)
 
 - **Quixel Megascans**, de Epic Games, obtenidas en [Fab](https://www.fab.com) con la licencia estándar: *Damaged Concrete Plaster* (vcllbbng), *Garbage Pile* (shllf2h), *Road Debris* (ub3aderka) y dos *Wooden Chair* (ukpgfbebw y uknkaffaw). Van integradas en el juego; no se reparten por separado.
+
+## Objetos escaneados (1.0.8)
+
+- **Quixel Megascans**, de Epic Games, obtenidos en [Fab](https://www.fab.com) con la licencia estándar: *Urban Office Equipment Chair Mixed Old 08* (yfrhfbf), *Urban Shanty Town Mattress Fabric Damaged* (xmbgfb0), dos *Cardboard Box* (vgyidauaw y tfglaawra), *Fluorescent Ceiling Lamp* (vidrear), *Rusty Metal Cabinet* (vjhledeaw), *Industrial Abandoned Factory Radiator Metal Rusted* (xesqaef), *Old Wooden Door* (wbmgdcpdw), *Concrete Rubble Pile* (tfxteboda) y *Fallen Pine Tree* (rfixh). Escalados y recomprimidos para el juego (`Tools/quixel_piezas.py`, `Tools/import_piezas.py`).

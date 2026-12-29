@@ -16,6 +16,14 @@ El programa no está firmado, así que Windows puede avisar al abrirlo. Si conf�
 
 **Necesitas** Windows 10 u 11 de 64 bits, una gráfica compatible con DirectX 12 y 15 GB libres. Se ha probado en una GeForce RTX 5060 de 8 GB; en equipos menos potentes, todavía no.
 
+## Novedades de la 1.0.8
+
+- Puertas nuevas en las 669 habitaciones del nivel 188: madera vieja con cuarterones y manilla de latón.
+- Sillas de oficina, un colchón y cajas de cartón en las Oficinas amarillas; radiadores de hierro en el 188 y en el hotel.
+- Fluorescentes con carcasa en el aparcamiento y los túneles, taquillas oxidadas, escombros en el centro comercial y pinos caídos en el bosque.
+- Arreglado: al girar muy deprisa mirando al suelo, el traje ya no tapa la vista.
+- Objetos escaneados de Quixel Megascans, de Epic Games (Fab).
+
 ## Novedades de la 1.0.7
 
 - Las Oficinas amarillas, mucho más reales: papel arrancado, moqueta con motas y rasgones, zócalo gastado y placas caídas.
