@@ -239,3 +239,12 @@ Grabaciones reales de «Door Open, Door Close Set», de qubodup — https://open
 - Diseño del nivel 969: «El parque de las ardillas», de **Oliver Limor** en la Backrooms Wiki en español (https://backrooms.fandom.com/es/wiki/Nivel_969), CC BY-SA 3.0. Adaptación libre al juego.
 - **El Sabueso** y **El Clump**: a partir de HorrorStalker (HorrorGameMaker.com) y CityZombie (Rikindle3D), CC0. **El Ladrón de Piel**: a partir de CityZombie, CC0. Reesculpidos por programa, con texturas, animaciones y sonidos propios.
 - Bosque del 969: escaneos CC0 de Poly Haven (https://polyhaven.com): pine_sapling_medium, fern_02, nettle_plant, moss_01, pine_roots, tree_stump_01, dead_tree_trunk, dry_branches_medium_01, bark_debris_01, rock_moss_set_01, rock_moss_set_02, rock_face_01, forest_leaves_03, forrest_ground_01, mud_forest, eucalyptus_bark, bark_bluegum y rock_face_04.
+
+## Oficinas amarillas, nivel 0 (1.0.7)
+
+- Papel arrancado, moqueta, placas del techo, zócalo y fluorescentes: texturas de **KenopsiaTV** (https://www.patreon.com/KenopsiaTV, escena «Rohners Backrooms»), recoloreadas y adaptadas, usadas con su permiso (29-12-2026). No incluye las texturas de Quixel/Megascans de esa escena.
+- Moqueta rasgada, migas de yeso, manchas y suciedad: elaboración propia (`Tools/office_layers.py`, `Tools/office_look.py`).
+
+## Desgaste de los niveles (1.0.7)
+
+- **Quixel Megascans**, de Epic Games, obtenidas en [Fab](https://www.fab.com) con la licencia estándar: *Damaged Concrete Plaster* (vcllbbng), *Garbage Pile* (shllf2h), *Road Debris* (ub3aderka) y dos *Wooden Chair* (ukpgfbebw y uknkaffaw). Van integradas en el juego; no se reparten por separado.
