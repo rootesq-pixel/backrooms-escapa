@@ -480,7 +480,7 @@
   /* ====================================================================
      5. Transición "noclip" al navegar por el menú
      ==================================================================== */
-  var noclipBusy = false;
+  var noclipBusy = false, noclipNext = null;
   function animateNoclip(from, to, ms, done) {
     var st = performance.now();
     (function f(now) {
@@ -489,13 +489,25 @@
       if (k < 1) requestAnimationFrame(f); else if (done) done();
     })(st);
   }
+  // dónde queda una sección de verdad: offsetTop no cuenta la escala del efecto; medir en pantalla durante la transición, sí
+  function placeOf(target) {
+    var y = 0;
+    for (var e = target; e; e = e.offsetParent) y += e.offsetTop;
+    return Math.max(0, y - (parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop) || 0));
+  }
+  function goTo(target) {
+    target.classList.add('is-visible');
+    window.scrollTo({ top: placeOf(target), behavior: 'instant' });
+    return window.scrollY;
+  }
   function noclipTo(target, hash) {
-    if (noclipBusy) return;
+    // otro enlace durante el efecto: se va a ese en cuanto acabe
+    if (noclipBusy) { noclipNext = [target, hash]; return; }
     noclipBusy = true;
     body.classList.add('fx-noclipping');
     spark();
     animateNoclip(0, 1, 420, function () {
-      target.scrollIntoView({ behavior: 'instant', block: 'start' });
+      var landed = goTo(target);
       if (history.pushState) history.pushState(null, '', hash); else location.hash = hash;
       S.camZ = S.targetZ = window.scrollY / 260 + driftZ;
       if (!target.hasAttribute('tabindex')) target.setAttribute('tabindex', '-1');
@@ -504,9 +516,17 @@
       animateNoclip(1, 0, 520, function () {
         body.classList.remove('fx-noclipping', 'fx-noclip-out');
         noclipBusy = false;
+        // si algo se ha recolocado mientras tanto y nadie ha movido la página, se ajusta
+        if (Math.abs(window.scrollY - landed) < 4) goTo(target);
+        if (noclipNext) { var next = noclipNext; noclipNext = null; noclipTo(next[0], next[1]); }
       });
     });
   }
+  // al abrir la página con un enlace a una sección, directa a ella
+  window.addEventListener('load', function () {
+    var first = location.hash.length > 1 && document.getElementById(location.hash.slice(1));
+    if (first) goTo(first);
+  });
   if (!reduce) {
     document.addEventListener('click', function (e) {
       if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
