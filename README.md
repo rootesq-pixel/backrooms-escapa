@@ -9,12 +9,17 @@ Juego de terror en primera persona para Windows, hecho con **Unreal Engine 5**. 
 ## Instalar
 
 1. Descarga `BackroomsEscape.exe` (0,6 MB) y guárdalo en la carpeta donde quieras el juego.
-2. Ábrelo. Descarga 7,6 GB en una carpeta «Backrooms Escape» y arranca el juego.
+2. Ábrelo. Descarga 7,7 GB en una carpeta «Backrooms Escape» y arranca el juego.
 3. Desde entonces, ábrelo con el acceso directo del escritorio. Si hay una versión nueva, baja solo lo que cambia.
 
 El programa no está firmado, así que Windows puede avisar al abrirlo. Si confías en la descarga, pulsa *Más información* → *Ejecutar de todas formas*.
 
 **Necesitas** Windows 10 u 11 de 64 bits, una gráfica compatible con DirectX 12 y 15 GB libres. Se ha probado en una GeForce RTX 5060 de 8 GB; en equipos menos potentes, todavía no.
+
+## Novedades de la 1.0.5
+
+- Las escaleras de las piscinas de Poolrooms ya no dan a columnas ni a estatuas, en ninguno de los ocho mapas.
+- Botella de agua de almendras nueva, en 4K y con su etiqueta. La de anacardo y la de neón también tienen la suya.
 
 ## Novedades de la 1.0.4
 
