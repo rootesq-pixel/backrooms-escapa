@@ -496,6 +496,7 @@
     return Math.max(0, y - (parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop) || 0));
   }
   function goTo(target) {
+    target.style.transition = 'none';  // al llegar por un enlace, el texto ya está puesto
     target.classList.add('is-visible');
     window.scrollTo({ top: placeOf(target), behavior: 'instant' });
     return window.scrollY;
