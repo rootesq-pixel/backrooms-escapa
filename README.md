@@ -9,12 +9,20 @@ Juego de terror en primera persona para Windows, hecho con **Unreal Engine 5**. 
 ## Instalar
 
 1. Descarga `BackroomsEscape.exe` (0,6 MB) y guárdalo en la carpeta donde quieras el juego.
-2. Ábrelo. Descarga 6,7 GB en una carpeta «Backrooms Escape» y arranca el juego.
+2. Ábrelo. Descarga 7,6 GB en una carpeta «Backrooms Escape» y arranca el juego.
 3. Desde entonces, ábrelo con el acceso directo del escritorio. Si hay una versión nueva, baja solo lo que cambia.
 
 El programa no está firmado, así que Windows puede avisar al abrirlo. Si confías en la descarga, pulsa *Más información* → *Ejecutar de todas formas*.
 
-**Necesitas** Windows 10 u 11 de 64 bits, una gráfica compatible con DirectX 12 y 14 GB libres. Se ha probado en una GeForce RTX 5060 de 8 GB; en equipos menos potentes, todavía no.
+**Necesitas** Windows 10 u 11 de 64 bits, una gráfica compatible con DirectX 12 y 15 GB libres. Se ha probado en una GeForce RTX 5060 de 8 GB; en equipos menos potentes, todavía no.
+
+## Novedades de la 1.0.4
+
+- Poolrooms es mucho más grande, con zonas nuevas. La sala que sube por la pared da la vuelta entera y la puerta negra lleva a un túnel.
+- El hotel, el complejo industrial, el parque de bolas y el patio también crecen, con más monstruos y más objetos.
+- Llaves realistas en todos los niveles. En Poolrooms ya no caen al agua, y en el online la que coge uno desaparece para los demás.
+- Los flotadores se mueven al empujarlos, también en el online.
+- En Poolrooms ya no se pierde cordura.
 
 ## Novedades de la 1.0.3
 
@@ -39,14 +47,14 @@ Cada nivel tiene 8 mapas y en cada partida te toca uno al azar.
 | 0 | Oficinas amarillas | Moqueta húmeda, papel amarillento, sirenas y apagones | El Alto, y alguien más cuando se va la luz |
 | 1 | Aparcamiento | Hormigón, pilares y muy poca luz | 2 × El Coloso |
 | 2 | Poolrooms | Salas inundadas, estatuas gigantes y arcos a oscuras | Nadie |
-| 3 | Hotel abandonado | Moqueta roja y lámparas casi muertas | 2 × El Huésped |
-| 4 | Complejo industrial | Chapa oxidada y luces de emergencia | 2 × El Hollín |
+| 3 | Hotel abandonado | Moqueta roja y lámparas casi muertas | 3 × El Huésped |
+| 4 | Complejo industrial | Chapa oxidada y luces de emergencia | 3 × El Hollín |
 | 5 | Campo infinito | Hierba, niebla y casas vacías | El Vigía |
-| 6 | Parque de bolas | Un parque infantil al que ya no viene nadie | El Sumergido |
+| 6 | Parque de bolas | Un parque infantil al que ya no viene nadie | 2 × El Sumergido |
 | 7 | Talasofobia | Un mar gris, una barca y una jaula hacia el fondo | Los Pálidos y El Farolero |
 | 114 | El Desierto Cálido | Dunas, tormentas, arenas movedizas y un todoterreno | Nadie |
 | 7460 | El pasillo de las puertas | Miles de puertas blancas iguales | Nadie que se vea |
-| 188 | El Patio de las Ventanas | Un patio cerrado y cinco plantas de ventanas | La Ventana |
+| 188 | El Patio de las Ventanas | Un patio enorme y ocho plantas de ventanas | La Ventana |
 
 ## Online
 
