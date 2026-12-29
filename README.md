@@ -16,6 +16,12 @@ El programa no está firmado, así que Windows puede avisar al abrirlo. Si conf�
 
 **Necesitas** Windows 10 u 11 de 64 bits, una gráfica compatible con DirectX 12 y 14 GB libres. Se ha probado en una GeForce RTX 5060 de 8 GB; en equipos menos potentes, todavía no.
 
+## Novedades de la 1.0.3
+
+- En el online, un icono de micro te dice si se te oye y una barra sigue el volumen de tu voz.
+- Modo libre: hablas sin pulsar nada y te silencias con la V. También sigue estando pulsar para hablar.
+- En la sala de espera ya se puede hablar, y se ve quién lo hace.
+
 ## Novedades de la 1.0.2
 
 - Poolrooms, rehecho entero: ocho mapas nuevos, estatuas gigantes, toboganes y arcos que dan a la oscuridad. Ya no hay monstruo.
