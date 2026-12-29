@@ -9,20 +9,20 @@ Juego de terror en primera persona para Windows, hecho con **Unreal Engine 5**. 
 ## Instalar
 
 1. Descarga `BackroomsEscape.exe` (0,6 MB) y guárdalo en la carpeta donde quieras el juego.
-2. Ábrelo. Descarga 6 GB en una carpeta «Backrooms Escape» y arranca el juego.
+2. Ábrelo. Descarga 6,7 GB en una carpeta «Backrooms Escape» y arranca el juego.
 3. Desde entonces, ábrelo con el acceso directo del escritorio. Si hay una versión nueva, baja solo lo que cambia.
 
 El programa no está firmado, así que Windows puede avisar al abrirlo. Si confías en la descarga, pulsa *Más información* → *Ejecutar de todas formas*.
 
 **Necesitas** Windows 10 u 11 de 64 bits, una gráfica compatible con DirectX 12 y 14 GB libres. Se ha probado en una GeForce RTX 5060 de 8 GB; en equipos menos potentes, todavía no.
 
-## Novedades de la 1.0.1
+## Novedades de la 1.0.2
 
-- Nivel 0: salas cerradas con puertas que se abren con la mano. En una está la llave de la salida.
-- Online: algo puede contestarte con tu voz o la de un compañero, y al caer pasas a espectador. Si caéis todos, el nivel empieza de nuevo.
-- Quien crea la sala puede reiniciar el nivel y expulsar a un jugador desde Esc.
-- `J` silba y `K` pone o quita la cámara VHS.
-- La cordura tiene barra y se nota, los monstruos ya no patinan y el salto pesa más.
+- Poolrooms, rehecho entero: ocho mapas nuevos, estatuas gigantes, toboganes y arcos que dan a la oscuridad. Ya no hay monstruo.
+- Las gotas resbalan por la cámara al salir del agua.
+- El cuerpo se mueve entero, también la cabeza, y los demás lo ven igual. La linterna va en la mano.
+- Al caer ves en primera persona lo que ve tu compañero.
+- Puertas con sonido grabado y paredes del nivel 0 arregladas.
 
 ## Niveles
 
@@ -32,7 +32,7 @@ Cada nivel tiene 8 mapas y en cada partida te toca uno al azar.
 |---|---|---|---|
 | 0 | Oficinas amarillas | Moqueta húmeda, papel amarillento, sirenas y apagones | El Alto, y alguien más cuando se va la luz |
 | 1 | Aparcamiento | Hormigón, pilares y muy poca luz | 2 × El Coloso |
-| 2 | Poolrooms | Azulejos y agua que no se acaba | El Ahogado |
+| 2 | Poolrooms | Salas inundadas, estatuas gigantes y arcos a oscuras | Nadie |
 | 3 | Hotel abandonado | Moqueta roja y lámparas casi muertas | 2 × El Huésped |
 | 4 | Complejo industrial | Chapa oxidada y luces de emergencia | 2 × El Hollín |
 | 5 | Campo infinito | Hierba, niebla y casas vacías | El Vigía |

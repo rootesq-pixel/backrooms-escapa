@@ -363,32 +363,17 @@
     sections.forEach(function (s) { secIO.observe(s); });
   }
 
-  // Títulos que se "decodifican" desde una cinta corrupta
-  var GLYPHS = '▓▒░█▌▐#@%&$?¿!¡01/\\<>ÑÁÉ_';
-  function scramble(h) {
-    var node = null;
-    for (var i = 0; i < h.childNodes.length; i++) if (h.childNodes[i].nodeType === 3 && h.childNodes[i].nodeValue.trim()) { node = h.childNodes[i]; break; }
-    if (!node || h.dataset.fxDone) return;
-    h.dataset.fxDone = '1';
-    var final = node.nodeValue, len = final.length, start = performance.now(), dur = 900;
-    if (!h.hasAttribute('aria-label')) { h.setAttribute('aria-label', h.textContent.trim()); h.dataset.fxAria = '1'; }
-    h.classList.add('fx-decoding');
-    (function step(now) {
-      var k = clamp((now - start) / dur, 0, 1), out = '';
-      for (var j = 0; j < len; j++) {
-        var c = final[j];
-        if (c === ' ' || j / len < k * 1.15 - 0.15) out += c; else out += GLYPHS[(Math.random() * GLYPHS.length) | 0];
-      }
-      node.nodeValue = out;
-      if (k < 1) requestAnimationFrame(step);
-      else { node.nodeValue = final; h.classList.remove('fx-decoding'); if (h.dataset.fxAria) h.removeAttribute('aria-label'); }
-    })(start);
+  // Los títulos entran con un temblor de color de cinta, siempre legibles
+  function shake(h) {
+    if (h.dataset.fxDone) return;
+    h.dataset.fxDone = '1'; h.classList.add('fx-decoding');
+    setTimeout(function () { h.classList.remove('fx-decoding'); }, 600);
   }
   var heads = $$('.section-head h2');
   heads.forEach(function (h) { h.classList.add('fx-head'); h.setAttribute('data-fx', h.textContent.trim()); });
   if (!reduce && 'IntersectionObserver' in window) {
     var hIO = new IntersectionObserver(function (es) {
-      es.forEach(function (e) { if (e.isIntersecting) { scramble(e.target); hIO.unobserve(e.target); } });
+      es.forEach(function (e) { if (e.isIntersecting) { shake(e.target); hIO.unobserve(e.target); } });
     }, { threshold: 0.6 });
     heads.forEach(function (h) { hIO.observe(h); });
   }
