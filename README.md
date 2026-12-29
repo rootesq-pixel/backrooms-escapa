@@ -9,12 +9,19 @@ Juego de terror en primera persona para Windows, hecho con **Unreal Engine 5**. 
 ## Instalar
 
 1. Descarga `BackroomsEscape.exe` (0,6 MB) y guárdalo en la carpeta donde quieras el juego.
-2. Ábrelo. Descarga 7,7 GB en una carpeta «Backrooms Escape» y arranca el juego.
+2. Ábrelo. Descarga 8,8 GB en una carpeta «Backrooms Escape» y arranca el juego.
 3. Desde entonces, ábrelo con el acceso directo del escritorio. Si hay una versión nueva, baja solo lo que cambia.
 
 El programa no está firmado, así que Windows puede avisar al abrirlo. Si confías en la descarga, pulsa *Más información* → *Ejecutar de todas formas*.
 
 **Necesitas** Windows 10 u 11 de 64 bits, una gráfica compatible con DirectX 12 y 15 GB libres. Se ha probado en una GeForce RTX 5060 de 8 GB; en equipos menos potentes, todavía no.
+
+## Novedades de la 1.0.6
+
+- Nivel 305, *Reflejos*: un laberinto de espejos de verdad, con cristales rotos y nada detrás.
+- Nivel 33.3, *Centro comercial nocturno*: tiendas, cine, supermercado y maniquíes que se mueven cuando no los miras.
+- Nivel 969, *El parque de las ardillas*: un bosque sin sol, una cabaña y una cueva que fue una prisión.
+- Tres criaturas nuevas: El Sabueso, El Ladrón de Piel y El Clump, cada una en su nivel y con sus propios sonidos.
 
 ## Novedades de la 1.0.5
 
@@ -60,6 +67,9 @@ Cada nivel tiene 8 mapas y en cada partida te toca uno al azar.
 | 114 | El Desierto Cálido | Dunas, tormentas, arenas movedizas y un todoterreno | Nadie |
 | 7460 | El pasillo de las puertas | Miles de puertas blancas iguales | Nadie que se vea |
 | 188 | El Patio de las Ventanas | Un patio enorme y ocho plantas de ventanas | La Ventana |
+| 305 | Reflejos | Espejos de suelo a techo, hormigón y frío | 3 × El Sabueso |
+| 33.3 | Centro comercial nocturno | Tiendas cerradas, cine, supermercado y música | Los Maniquíes y 2 × El Ladrón de Piel |
+| 969 | El parque de las ardillas | Bosque con niebla, cabaña y cueva | Las Ardillas, los Gnomos y 2 × El Clump |
 
 ## Online
 

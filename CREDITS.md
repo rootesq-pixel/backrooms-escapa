@@ -220,3 +220,22 @@ Preparadas con `Tools/audio/prep_steps.py` (moqueta, hormigón) y `Tools/audio/p
 | `W188RugBorder_*` | v7.12.1: alfombra (cenefa) | ambientCG Carpet015 — https://ambientcg.com/a/Carpet015 | CC0 1.0 |
 
 Reempaquetadas con `Tools/w188/pack_textures.py` y, las de los muebles (v7.12.1), con `Tools/w188/pack_room_textures.py` (albedo, normales y máscara Standard; 512–2048 px). Lo que se ve por las ventanas abiertas son las miniaturas de los niveles del propio juego. El cielo nublado reutiliza `kloofendal_overcast_puresky` (Poly Haven, CC0, ya citado). Siluetas de la Ventana, Periféricos, cortinas, muebles y geometría: trabajo propio, CC0. Sonidos del nivel (golpes en el cristal, puertas lejanas, golpe grave al atraparte): sintetizados por código o reutilizados del proyecto, graves, sin crujidos de madera ni siseo.
+
+## Sonido de las puertas (nivel 0)
+
+Grabaciones reales de «Door Open, Door Close Set», de qubodup — https://opengameart.org/content/door-open-door-close-set — CC0 (dominio público). Recortadas, filtradas y mezcladas con una cola de sala propia.
+
+## Estatuas gigantes (Poolrooms)
+
+| Estatua | Origen | Licencia |
+|---|---|---|
+| Busto romano | «Marble Bust 01», de Rico Cilliers (Poly Haven) — https://polyhaven.com/a/marble_bust_01 | CC0 1.0 |
+| Cabeza de Afrodita | Escaneo de Three D Scans (Oliver Laric) — https://threedscans.com | Sin derechos reservados |
+| Zenobia encadenada (Harriet Hosmer) | Escaneo de Three D Scans (Oliver Laric) — https://threedscans.com | Sin derechos reservados |
+
+## Niveles 305, 33.3 y 969 (1.0.6)
+- Diseño del nivel 305: «Level 305», de sus editores en la Backrooms Wiki en inglés (https://backrooms.fandom.com/wiki/Level_305, lista completa en el historial de la página), CC BY-SA 3.0. Adaptación libre al juego.
+- Diseño del nivel 33.3: «Centro Comercial Nocturno», creado por **Thelumi** y ampliado por **SophisticatedLeopard771** en la Backrooms Wiki en español (https://backrooms.fandom.com/es/wiki/Nivel_33.3), CC BY-SA 3.0. Adaptación libre al juego.
+- Diseño del nivel 969: «El parque de las ardillas», de **Oliver Limor** en la Backrooms Wiki en español (https://backrooms.fandom.com/es/wiki/Nivel_969), CC BY-SA 3.0. Adaptación libre al juego.
+- **El Sabueso** y **El Clump**: a partir de HorrorStalker (HorrorGameMaker.com) y CityZombie (Rikindle3D), CC0. **El Ladrón de Piel**: a partir de CityZombie, CC0. Reesculpidos por programa, con texturas, animaciones y sonidos propios.
+- Bosque del 969: escaneos CC0 de Poly Haven (https://polyhaven.com): pine_sapling_medium, fern_02, nettle_plant, moss_01, pine_roots, tree_stump_01, dead_tree_trunk, dry_branches_medium_01, bark_debris_01, rock_moss_set_01, rock_moss_set_02, rock_face_01, forest_leaves_03, forrest_ground_01, mud_forest, eucalyptus_bark, bark_bluegum y rock_face_04.
