@@ -20,6 +20,8 @@ El programa no está firmado, así que Windows puede avisar al abrirlo. Si conf�
 
 - La pila de la linterna dura el triple en todos los niveles: entre 5 y 20 minutos de luz.
 - Cada pila recarga la linterna entera; antes, un 35 %.
+- Menos de la mitad de ardillas en el nivel 969, y chillan mucho menos.
+- En el nivel 969, los pasos suenan a tierra y hojarasca.
 
 ## Novedades de la 1.0.12
 
