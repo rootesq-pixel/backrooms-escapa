@@ -16,6 +16,12 @@ El programa no está firmado, así que Windows puede avisar al abrirlo. Si conf�
 
 **Necesitas** Windows 10 u 11 de 64 bits, una gráfica compatible con DirectX 12 y 15 GB libres. Se ha probado en una GeForce RTX 5060 de 8 GB; en equipos menos potentes, todavía no.
 
+## Novedades de la 1.0.15
+
+- El portal se cierra a tu espalda. Al cruzarlo te giras y ves la pared recomponerse trozo a trozo, con el laboratorio al otro lado.
+- Y la golpeas. Corres, llegas tarde y la emprendes a puñetazos con la pared hasta que te rindes. Con E se salta.
+- También en línea. El portal espera a que cruce todo el grupo, y los compañeros te ven ante la pared.
+
 ## Novedades de la 1.0.14
 
 - La historia, en escenas animadas. Una cinta de 1994, una llamada a las 23:58 y tú despertando en el laboratorio. Con voces y subtítulos, y con E se salta.
