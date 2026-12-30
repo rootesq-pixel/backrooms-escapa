@@ -16,6 +16,15 @@ El programa no está firmado, así que Windows puede avisar al abrirlo. Si conf�
 
 **Necesitas** Windows 10 u 11 de 64 bits, una gráfica compatible con DirectX 12 y 15 GB libres. Se ha probado en una GeForce RTX 5060 de 8 GB; en equipos menos potentes, todavía no.
 
+## Novedades de la 1.0.14
+
+- La historia, en escenas animadas. Una cinta de 1994, una llamada a las 23:58 y tú despertando en el laboratorio. Con voces y subtítulos, y con E se salta.
+- Las cintas de Julia. Hay una en cada nivel. Al ponerla se ve lo que grabó allí y lo que tenía detrás.
+- Sus hojas y el teléfono. Una hoja escrita por ella en cada nivel, y un teléfono en el laboratorio que se puede descolgar.
+- Dos finales. En el último ascensor decides tú: dejar que la puerta se cierre o aguantarla.
+- Voces y subtítulos a tu gusto. En Configuración, Sonido, hay un volumen para las voces y un interruptor para los subtítulos.
+- El botón del ascensor se pulsa. La mano sube y aprieta el botón, y los compañeros también lo ven.
+
 ## Novedades de la 1.0.13
 
 - La pila de la linterna dura el triple en todos los niveles: entre 5 y 20 minutos de luz.
