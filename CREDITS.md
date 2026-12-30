@@ -256,3 +256,7 @@ Grabaciones reales de «Door Open, Door Close Set», de qubodup — https://open
 ## Hotel (1.0.9)
 
 - Hotel del nivel 3 (1.0.9): escaneos CC0 de Poly Haven (https://polyhaven.com). Modelos: GothicBed_01, ClassicNightstand_01, GothicCommode_01, GothicCabinet_01, ArmChair_01, GreenChair_01, Sofa_01, WoodenTable_03, small_wooden_table_01, Chandelier_01, Chandelier_03, fancy_picture_frame_01, fancy_picture_frame_02, ornate_mirror_01, mantel_clock_01, vintage_suitcase. Texturas: velour_velvet, rough_linen, quatrefoil_jacquard_fabric, rosewood_veneer1, lacquered_cherry_wood, dirty_carpet. Puertas, molduras, apliques, mesas, manteles, ropa de cama, carros y estanterías: modelados para este juego.
+
+## Bosque (1.0.10)
+
+- **Quixel Megascans**, de Epic Games, obtenidos en [Fab](https://www.fab.com) con la licencia estándar, para el bosque del nivel 969: *Nordic Forest Tree Trunk Spruce Large* (xeticd0ga), *Nordic Forest Tree Uprooted Small* (xiejeio), *Nordic Forest Ledge Root Large* (xj1odjt), *Nordic Forest Ground Patch Root* (tkwqbbofa), *Mossy Forest Boulder* (wc1kedt), *Pine Tree Stump* (rfxaw), *Mossy Forest Floor* (vfylbge) y *Pine Tree Bark* (tf5kfenr). Adaptados al juego (`Tools/forest_props.py`, `Tools/forest_look.py`, `Tools/quixel_piezas.py`).
