@@ -16,6 +16,11 @@ El programa no está firmado, así que Windows puede avisar al abrirlo. Si conf�
 
 **Necesitas** Windows 10 u 11 de 64 bits, una gráfica compatible con DirectX 12 y 15 GB libres. Se ha probado en una GeForce RTX 5060 de 8 GB; en equipos menos potentes, todavía no.
 
+## Novedades de la 1.0.13
+
+- La pila de la linterna dura el triple en todos los niveles: entre 5 y 20 minutos de luz.
+- Cada pila recarga la linterna entera; antes, un 35 %.
+
 ## Novedades de la 1.0.12
 
 - El triple de resistencia en todos los niveles: más de 12 segundos corriendo seguidos, cuando antes eran 4.
