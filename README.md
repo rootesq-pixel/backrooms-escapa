@@ -16,6 +16,13 @@ El programa no está firmado, así que Windows puede avisar al abrirlo. Si conf�
 
 **Necesitas** Windows 10 u 11 de 64 bits, una gráfica compatible con DirectX 12 y 15 GB libres. Se ha probado en una GeForce RTX 5060 de 8 GB; en equipos menos potentes, todavía no.
 
+## Novedades de la 1.0.17
+
+- Destapa y bebe. El agua de almendras se abre con la mano, el tapón sale y te la bebes a tragos. Tus compañeros te ven y te oyen hacerlo.
+- La hierba se aparta. En el Campo infinito y en el bosque de las ardillas, la hierba, los helechos y las flores se doblan donde pisas y luego se levantan.
+- Linterna con clic de verdad. Encenderla y apagarla suena a una linterna real.
+- Más calma en el nivel 0. El apagón y la sirena tardan más en llegar y se repiten menos.
+
 ## Novedades de la 1.0.16
 
 - Cada nivel suena a lo que es. Trece niveles con ambientes grabados: tubos que zumban, goteras con eco, viento en el desierto, búhos y grillos en el bosque.
