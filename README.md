@@ -16,6 +16,12 @@ El programa no está firmado, así que Windows puede avisar al abrirlo. Si conf�
 
 **Necesitas** Windows 10 u 11 de 64 bits, una gráfica compatible con DirectX 12 y 15 GB libres. Se ha probado en una GeForce RTX 5060 de 8 GB; en equipos menos potentes, todavía no.
 
+## Novedades de la 1.0.11
+
+- Los espejos del hotel (nivel 3) reflejan: te ves con el traje y ves lo que tienes detrás.
+- La luz de la linterna rebota en el espejo y te ilumina.
+- Los maniquíes del centro comercial (nivel 33.3), con plástico viejo, grietas y mugre: ya no se ven blancos al iluminarlos.
+
 ## Novedades de la 1.0.10
 
 - El bosque del nivel 969, rehecho en sus ocho mapas: troncos con corteza y raíces escaneadas, taludes, árboles arrancados, rocas con musgo y tocones.
