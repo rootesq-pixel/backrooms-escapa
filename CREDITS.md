@@ -252,3 +252,7 @@ Grabaciones reales de «Door Open, Door Close Set», de qubodup — https://open
 ## Objetos escaneados (1.0.8)
 
 - **Quixel Megascans**, de Epic Games, obtenidos en [Fab](https://www.fab.com) con la licencia estándar: *Urban Office Equipment Chair Mixed Old 08* (yfrhfbf), *Urban Shanty Town Mattress Fabric Damaged* (xmbgfb0), dos *Cardboard Box* (vgyidauaw y tfglaawra), *Fluorescent Ceiling Lamp* (vidrear), *Rusty Metal Cabinet* (vjhledeaw), *Industrial Abandoned Factory Radiator Metal Rusted* (xesqaef), *Old Wooden Door* (wbmgdcpdw), *Concrete Rubble Pile* (tfxteboda) y *Fallen Pine Tree* (rfixh). Escalados y recomprimidos para el juego (`Tools/quixel_piezas.py`, `Tools/import_piezas.py`).
+
+## Hotel (1.0.9)
+
+- Hotel del nivel 3 (1.0.9): escaneos CC0 de Poly Haven (https://polyhaven.com). Modelos: GothicBed_01, ClassicNightstand_01, GothicCommode_01, GothicCabinet_01, ArmChair_01, GreenChair_01, Sofa_01, WoodenTable_03, small_wooden_table_01, Chandelier_01, Chandelier_03, fancy_picture_frame_01, fancy_picture_frame_02, ornate_mirror_01, mantel_clock_01, vintage_suitcase. Texturas: velour_velvet, rough_linen, quatrefoil_jacquard_fabric, rosewood_veneer1, lacquered_cherry_wood, dirty_carpet. Puertas, molduras, apliques, mesas, manteles, ropa de cama, carros y estanterías: modelados para este juego.
