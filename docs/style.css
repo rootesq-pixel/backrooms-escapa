@@ -269,7 +269,7 @@ body.is-tracking main { animation: tracking-shift .45s steps(6); }
 .monster-card figure:hover img { transform: scale(1.04); filter: contrast(1.2) brightness(1.02); }
 .monster-card figure { height: 100%; display: flex; flex-direction: column; }
 .monster-card .monster-img { position: relative; overflow: hidden; }
-.monster-card .monster-img::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to top, rgba(11,10,7,1) 0%, transparent 35%); pointer-events: none; }
+.monster-card .monster-img::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to top, rgba(11,10,7,1) 0%, rgba(11,10,7,.55) 11%, transparent 24%); pointer-events: none; }
 .monster-card figcaption { position: relative; margin-top: -2.2rem; z-index: 2; padding: 0 1.2rem 1.3rem; display: grid; gap: .25rem; align-content: start; }
 .monster-level { font-family: var(--mono); font-size: .78rem; letter-spacing: .12em; color: var(--yellow); text-transform: uppercase; }
 .monster-name { font-family: var(--mono); font-size: 1.6rem; color: #fff; text-transform: uppercase; letter-spacing: .05em; text-shadow: 0 0 12px rgba(229,50,45,.55); }
