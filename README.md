@@ -16,6 +16,15 @@ El programa no está firmado, así que Windows puede avisar al abrirlo. Si conf�
 
 **Necesitas** Windows 10 u 11 de 64 bits, una gráfica compatible con DirectX 12 y 15 GB libres. Se ha probado en una GeForce RTX 5060 de 8 GB; en equipos menos potentes, todavía no.
 
+## Novedades de la 1.0.21
+
+- Todoterreno nuevo. El coche del desierto está rehecho desde cero, por fuera y por dentro, y sus faros alumbran de verdad.
+- Conductor. Se te ve al volante cuando miras el coche desde fuera, y tus compañeros también te ven.
+- Dunas y arenas. El coche sube las dunas sin atravesarlas, y las arenas movedizas ya no te sueltan junto a la salida.
+- Nivel 7460. Ya no te caes del mapa al cruzar algunas puertas. Y si te caes en cualquier nivel, vuelves a suelo firme.
+- Nivel 33.3. Cochecito de monedas nuevo y maniquíes sin peana, de pie en el suelo.
+- Agua de almendras. Rellena la cordura entera, y hay más botellas en todos los niveles que las tienen, sobre todo en el nivel 0.
+
 ## Novedades de la 1.0.20
 
 - El Osario. Una criatura nueva en el nivel 0. Empieza siendo una mano que busca huesos y se va montando sola hasta ponerse en pie. No ataca.
