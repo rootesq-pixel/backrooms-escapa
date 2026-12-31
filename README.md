@@ -16,6 +16,14 @@ El programa no está firmado, así que Windows puede avisar al abrirlo. Si conf�
 
 **Necesitas** Windows 10 u 11 de 64 bits, una gráfica compatible con DirectX 12 y 15 GB libres. Se ha probado en una GeForce RTX 5060 de 8 GB; en equipos menos potentes, todavía no.
 
+## Novedades de la 1.0.20
+
+- El Osario. Una criatura nueva en el nivel 0. Empieza siendo una mano que busca huesos y se va montando sola hasta ponerse en pie. No ataca.
+- Rastros. El Osario camina despacio, de repente esprinta, y se arrastra por las paredes dejando una mancha negra que no se va.
+- Gritos a lo lejos. En el nivel 0 se oye de vez en cuando a Julia pidiendo ayuda.
+- Eco. El sonido cambia según el sitio: retumba en naves, cuevas y piscinas, y se apaga con moqueta o al aire libre.
+- Ascensor. Ahora se baja pulsando el botón de dentro, y suena música de espera.
+
 ## Novedades de la 1.0.19
 
 - Repaso de los 14 niveles. Paredes, suelos, techos y objetos de todos los niveles, mirados de cerca y arreglados.
