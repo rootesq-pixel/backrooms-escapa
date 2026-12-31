@@ -16,6 +16,16 @@ El programa no está firmado, así que Windows puede avisar al abrirlo. Si conf�
 
 **Necesitas** Windows 10 u 11 de 64 bits, una gráfica compatible con DirectX 12 y 15 GB libres. Se ha probado en una GeForce RTX 5060 de 8 GB; en equipos menos potentes, todavía no.
 
+## Novedades de la 1.0.19
+
+- Repaso de los 14 niveles. Paredes, suelos, techos y objetos de todos los niveles, mirados de cerca y arreglados.
+- Desierto. Las rocas gigantes ahora son macizas y las cuevas tienen relieve de roca; ya no se ve el cielo por las grietas.
+- Ascensores al aire libre. La caseta es de tablas pintadas y ya no tapa la pantalla de la planta.
+- Campo. Los cables de la luz llegan a los postes.
+- Océano. El fondo del mar ya no tiene la roca estirada y el faro se ve entero.
+- Bosque. El pie de los árboles se funde con el tronco, sin corte.
+- Paredes y techos. Arregladas las lámparas dobles del nivel 0, el hueco bajo el ascensor de las Poolrooms y las superficies que parpadeaban.
+
 ## Novedades de la 1.0.18
 
 - Pisadas en agua de verdad. Andar y correr por el agua suena a pies en el agua, con grabaciones nuevas para cada ritmo. También al saltar, al caer y cuando pasan tus compañeros.
