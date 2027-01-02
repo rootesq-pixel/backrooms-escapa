@@ -16,6 +16,13 @@ El programa no está firmado, así que Windows puede avisar al abrirlo. Si conf�
 
 **Necesitas** Windows 10 u 11 de 64 bits, una gráfica compatible con DirectX 12 y 15 GB libres. Se ha probado en una GeForce RTX 5060 de 8 GB; en equipos menos potentes, todavía no.
 
+## Novedades de la 1.0.23
+
+- Menú de inicio nuevo. Mucho más limpio, sobre la sala del portal: las luces se encienden una a una hasta llegar a ti y la cámara sigue al ratón.
+- Entras por el portal. Al empezar o continuar una partida, la cámara cruza el portal.
+- No estás solo. Si te quedas un rato en el menú, mira bien cuando se vaya la luz. Con «Sustos suaves» no pasa.
+- Todos los menús. Pausa, niveles, online y configuración llevan la misma letra y los mismos colores, y suenan al moverte por ellos.
+
 ## Novedades de la 1.0.22
 
 - Nivel !, el hospital. Se va la luz, suena la sirena y algo echa a correr detrás de ti. Atraviesa el hospital entero hasta el ascensor sin pararte.
